@@ -1,0 +1,7 @@
+Public class Winter
+{
+Public static void main String[]args
+{
+System.out.printIn("This is my first class");
+}
+}
